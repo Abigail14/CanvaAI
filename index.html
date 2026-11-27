@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canva AI im Unterricht · Team Steinkara</title>
+<meta name="description" content="Handout und Schritt-für-Schritt-Anleitung zu Canva AI für Lehrkräfte – Team Steinkara">
+<style>
+:root{
+  --bg:#0f3a42; --bg2:#15444c; --card:#1b5258; --mint:#56beb8; --mint2:#8fd8d2;
+  --cream:#f5ede2; --muted:#cfe3df; --light:#cfeae5; --ink:#0d2f38;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--cream);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;font-size:16px}
+h1,h2,h3{font-family:"Poppins","Inter",system-ui,sans-serif;line-height:1.2}
+a{color:var(--mint2)}
+b{color:var(--mint2);font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(15,58,66,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+nav .brand{font-weight:700;color:var(--cream);text-decoration:none;font-family:"Poppins",sans-serif}
+nav .brand span{color:var(--mint)}
+nav .links{display:flex;gap:6px}
+nav .links a{color:var(--cream);text-decoration:none;padding:7px 14px;border-radius:999px;font-weight:600;font-size:15px}
+nav .links a:hover{background:var(--card)}
+
+.hero{background:radial-gradient(ellipse at 90% 0%,#1d5f63 0%,rgba(15,58,66,0) 60%),var(--bg);padding:70px 0 50px}
+.bar{width:64px;height:6px;border-radius:3px;background:var(--mint);margin-bottom:18px}
+.hero h1{font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{color:var(--mint)}
+.hero p.lead{font-size:19px;color:var(--muted);margin-top:14px;max-width:680px}
+.team{margin-top:22px;font-size:16px}
+.team strong{color:var(--mint);font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--mint);color:var(--ink);font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--cream);border:2px solid var(--mint)}
+
+section.part{padding:60px 0;border-top:1px solid rgba(255,255,255,.06)}
+section.part.alt{background:var(--bg2)}
+.part-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.part-head h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+.part-head h2 span{color:var(--mint)}
+.part-head p{color:var(--muted);margin-top:6px;max-width:640px}
+.dl{font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid var(--mint);color:var(--mint2);padding:8px 14px;border-radius:8px;white-space:nowrap}
+.dl:hover{background:var(--card)}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.full{grid-column:1/-1}
+.card{background:var(--card);border-radius:14px;padding:22px 24px}
+.card.light{background:var(--light);color:var(--ink)}
+.card.light b{color:var(--bg);font-weight:700}
+.card h3{font-size:20px;font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.light .num{background:var(--bg);color:var(--cream)}
+.card p+p{margin-top:8px}
+.card ul{padding-left:20px}
+.card li+li{margin-top:5px}
+.box{background:rgba(255,255,255,.06);border-radius:10px;padding:16px 18px}
+.box h4{font-family:"Poppins",sans-serif;color:var(--mint2);font-size:17px;margin-bottom:6px}
+.plus h4{color:var(--mint)}
+.minus h4{color:#f2b8a6}
+
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;vertical-align:top;border-bottom:1px solid rgba(255,255,255,.08)}
+td:first-child{width:110px;color:var(--mint2);font-weight:600}
+tr:last-child td{border-bottom:0}
+
+.step{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.step img,.card img{display:block;width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.2)}
+.card img{margin-top:12px}
+.note{color:var(--muted);font-size:15px}
+
+.src li{font-size:15px;color:var(--muted)}
+.src li+li{margin-top:6px}
+
+footer{padding:28px 0 36px;border-top:1px solid rgba(255,255,255,.08);color:#a9c9c4;font-size:12px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:820px){
+  .grid,.grid3,.step{grid-template-columns:1fr}
+  nav .brand{display:none}
+  nav .wrap{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Canva <span>AI</span></a>
+  <div class="links"><a href="#handout">Handout</a><a href="#anleitung">Anleitung</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="bar"></div>
+  <h1>Canva <span>AI</span> im Unterricht</h1>
+  <p class="lead">Handout und Schritt-für-Schritt-Anleitung zur Teampräsentation „digitales Unterrichtsmittel“. Schwerpunkt: Lehrkräfte und die kostenlose Version.</p>
+  <div class="team"><strong>Team Steinkara</strong><br>Esma Topkara · Abigail Steinhardt</div>
+  <div class="btns">
+    <a class="btn" href="#handout">Zum Handout</a>
+    <a class="btn ghost" href="#anleitung">Zur Anleitung</a>
+  </div>
+</div></header>
+
+<!-- ================= HANDOUT ================= -->
+<section class="part" id="handout"><div class="wrap">
+  <div class="part-head">
+    <div><h2>Handout: <span>das Wichtigste</span></h2>
+    <p>Tool, Kosten, Funktionen, Unterrichtseinsätze, Grenzen und Datenschutz auf einen Blick.</p></div>
+    <a class="dl" href="downloads/Canva_AI_Handout.pdf" download>PDF herunterladen</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3><span class="num">1</span>Das Tool</h3>
+      <table>
+        <tr><td>Name</td><td>Canva AI (KI-Assistent der Design-Plattform Canva)</td></tr>
+        <tr><td>Anbieter</td><td>Canva Pty Ltd, Sydney, Australien</td></tr>
+        <tr><td>Zweck</td><td>Aus einer kurzen Beschreibung (Prompt) entstehen Präsentationen, Arbeitsaufträge, Texte und Bilder als Entwurf, der im Canva-Editor weiterbearbeitet wird.</td></tr>
+        <tr><td>Link</td><td><a href="https://www.canva.com/ai" target="_blank" rel="noopener">www.canva.com/ai</a></td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3><span class="num">2</span>Voraussetzungen und Kosten</h3>
+      <ul>
+        <li><b>Konto:</b> Anmeldung mit E-Mail, Google oder Apple</li>
+        <li><b>Technik:</b> Internet; aktueller Browser (Chrome, Firefox, Edge, Safari) oder App für Windows, macOS, iOS, Android</li>
+        <li><b>Sprache:</b> Prompts auf Deutsch möglich</li>
+        <li><b>Canva Free:</b> 0 €, bis zu ca. 20 KI-Nutzungen pro Monat, 5 GB Speicher</li>
+        <li><b>Canva Pro:</b> 110 €/Jahr (oder 12 €/Monat), etwa 10-faches KI-Kontingent, Premium-Vorlagen</li>
+        <li><b>Canva Education:</b> gratis für verifizierte Lehrkräfte an Schulen, auch Berufsschulen (nicht für Studierende)</li>
+      </ul>
+    </div>
+
+    <div class="card full">
+      <h3><span class="num">3</span>Wichtigste Funktionen</h3>
+      <div class="grid3">
+        <div class="box"><h4>Präsentation per Prompt</h4><p>Erzeugt einen Foliensatz mit Gliederung, Layout, Text und Bildern. Export als PDF oder PowerPoint.</p></div>
+        <div class="box"><h4>Magic Write</h4><p>Schreibt, kürzt und vereinfacht Texte, z. B. einen Arbeitsauftrag in zwei Schwierigkeitsstufen oder Fragen mit Lösung.</p></div>
+        <div class="box"><h4>Weitere KI-Funktionen</h4><p>Bilder und Grafiken erzeugen, Designs übersetzen, Diagramme, Videos, kleine Web-Apps (Canva Code).</p></div>
+      </div>
+    </div>
+
+    <div class="card full">
+      <h3><span class="num">4</span>Drei Unterrichtseinsätze</h3>
+      <div class="grid3">
+        <div class="box"><h4>Differenzierter Arbeitsauftrag</h4><p>Magic Write formuliert einen Arbeitsauftrag und per „vereinfachen“ eine leichtere Fassung dazu. So arbeiten alle an derselben Aufgabe, jeweils auf ihrem Niveau.</p></div>
+        <div class="box"><h4>Unterstützende Präsentation</h4><p>Aus einem Prompt entsteht ein Foliensatz für Einstieg oder Input. Fachlich geprüft, visualisiert er den Unterricht und dient danach als Zusammenfassung.</p></div>
+        <div class="box"><h4>Unterrichtsvorbereitung</h4><p>Zu einem Thema entstehen rasch Lernplakat, Infografik und Quizfragen. Das erleichtert Methodenvielfalt, und die Verbindung von Text und Bild unterstützt das Verstehen.</p></div>
+      </div>
+    </div>
+
+    <div class="card full">
+      <h3><span class="num">5</span>Vorteile, Nachteile und Grenzen</h3>
+      <div class="grid">
+        <div class="box plus"><h4>+ Vorteile</h4><ul>
+          <li>Rohentwurf in etwa zwei Minuten</li>
+          <li>ansprechendes Layout ohne Designkenntnisse</li>
+          <li>einfache Differenzierung (zwei Niveaus eines Auftrags)</li>
+          <li>bekannte, intuitive Oberfläche; Prompts auf Deutsch</li></ul></div>
+        <div class="box minus"><h4>– Nachteile und Grenzen</h4><ul>
+          <li>Inhalte oft allgemein und teils fachlich falsch: Prüfung nötig</li>
+          <li>kleines Gratis-Kontingent, danach keine KI-Funktionen bis Monatsende</li>
+          <li>abhängig von Internet, Gerät und Konto</li>
+          <li>Kontingente und Bedingungen ändern sich häufig</li></ul></div>
+      </div>
+    </div>
+
+    <div class="card full">
+      <h3><span class="num">6</span>Datenschutz und Urheberrecht</h3>
+      <div class="grid">
+        <ul>
+          <li><b>Keine Daten von Lernenden</b> (Namen, Noten, Fotos) in Prompts oder Uploads</li>
+          <li>In Canva Free werden Inhalte standardmäßig zur KI-Verbesserung genutzt: in den <b>Datenschutz-Einstellungen abschalten</b></li>
+          <li>Kein Auftragsverarbeitungsvertrag in Free; Einsatz mit Lernenden vorher mit der Schulleitung klären</li>
+        </ul>
+        <ul>
+          <li><b>Keine fremden geschützten Materialien</b> hochladen (z. B. Schulbuchseiten); keine Marken oder Figuren im Prompt</li>
+          <li>Canva filtert unangemessene Inhalte, prüft aber <b>nicht die fachliche Richtigkeit</b>: das bleibt Aufgabe der Lehrperson</li>
+          <li>KI-Nutzung auf Unterlagen <b>kennzeichnen</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card full src">
+      <h3><span class="num">7</span>Quellen</h3>
+      <ul>
+        <li>Canva Hilfecenter: Understanding your AI usage, <a href="https://www.canva.com/help/ai-access/" target="_blank" rel="noopener">canva.com/help/ai-access</a></li>
+        <li>Canva Hilfecenter: Get started with Canva AI, <a href="https://www.canva.com/help/using-canva-ai/" target="_blank" rel="noopener">canva.com/help/using-canva-ai</a></li>
+        <li>Canva Hilfecenter: Technical requirements, <a href="https://www.canva.com/help/technical-requirements/" target="_blank" rel="noopener">canva.com/help/technical-requirements</a></li>
+        <li>Canva Preise, <a href="https://www.canva.com/de_de/preise/" target="_blank" rel="noopener">canva.com/de_de/preise</a></li>
+        <li>Canva Education, Teilnahmeberechtigung, <a href="https://www.canva.com/de_de/bildung/zulassungskriterien/" target="_blank" rel="noopener">canva.com/de_de/bildung/zulassungskriterien</a></li>
+        <li>Canva Trust Center, Datenschutz, <a href="https://www.canva.com/trust/privacy/" target="_blank" rel="noopener">canva.com/trust/privacy</a></li>
+        <li>Canva AI Safety, <a href="https://www.canva.com/policies/ai-safety/" target="_blank" rel="noopener">canva.com/policies/ai-safety</a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ================= ANLEITUNG ================= -->
+<section class="part alt" id="anleitung"><div class="wrap">
+  <div class="part-head">
+    <div><h2>Anleitung: <span>Schritt für Schritt</span></h2>
+    <p>Von der Anmeldung bis zum fertigen Ergebnis. Die Schritte zeigen wir am Beispiel einer Präsentation; Arbeitsaufträge, Texte oder Bilder entstehen genauso.</p></div>
+    <a class="dl" href="downloads/Canva_AI_Anleitung.pdf" download>PDF herunterladen</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3><span class="num">1</span>Tool aufrufen</h3>
+      <p>Im Browser <b>canva.com</b> öffnen (Chrome, Firefox, Edge oder Safari) oder die Canva-App für Windows, macOS, iOS bzw. Android starten.</p>
+      <h3 style="margin-top:18px"><span class="num">2</span>Registrieren oder anmelden</h3>
+      <p>Auf <b>Anmelden</b> bzw. <b>Registrieren</b> klicken und eine Methode wählen: E-Mail-Adresse, Google, Apple oder weitere Optionen unter <b>Anders weitermachen</b>.</p>
+      <p class="note">Mit der Anmeldung stimmt man den Nutzungsbedingungen von Canva zu.</p>
+      <img src="img/1_anmelden.jpg" alt="Anmeldefenster von Canva" style="max-width:260px">
+    </div>
+
+    <div class="card light">
+      <h3><span class="num">★</span>Tipp für die Schule: Canva Education</h3>
+      <p>Lehrkräfte an Schulen können <b>Canva Education kostenlos</b> beantragen: auf canva.com im Menü <b>Bildung</b> bei „Lehrkräfte“ auf <b>Jetzt verifizieren lassen</b> klicken und einen Lehrnachweis hochladen. Schulen können über „Schulen“ auch Lizenzen für das ganze Kollegium beantragen.</p>
+      <img src="img/2_education.jpg" alt="Canva Education Seite">
+      <p style="margin-top:12px">Vorteile: Pro-Funktionen, deutlich mehr KI-Nutzungen, Klassen einladen, Inhalte werden nicht für KI-Training verwendet. Studierende sind ausgenommen.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="num">3</span>Grundeinstellungen</h3>
+      <p>Profilbild unten links &gt; <b>Einstellungen</b>: Sprache auf Deutsch stellen, unter <b>Datenschutz</b> die Nutzung eigener Inhalte für KI-Training ausschalten, unter <b>Abrechnung</b> das verbleibende KI-Kontingent prüfen.</p>
+      <h3 style="margin-top:18px"><span class="num">4</span>Prompt eingeben</h3>
+      <p>Links auf <b>Canva AI</b> klicken und beschreiben, was entstehen soll: Thema, Zielgruppe, Umfang, Sprache, Stil. <b>Keine Daten von Lernenden</b> eingeben.</p>
+      <img src="img/3_prompt.jpg" alt="Prompt-Eingabe in Canva AI">
+      <p style="margin-top:12px">Für einen Arbeitsauftrag: <b>Erstellen</b> &gt; Doc anlegen und <b>Magic Write</b> aufrufen.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="num">5</span>Gliederung prüfen und generieren</h3>
+      <p>Canva AI schlägt zuerst eine <b>Foliengliederung</b> vor. Einzelne Punkte lassen sich aufklappen und ändern. Passt die Struktur, auf <b>Präsentation generieren</b> klicken. Nach etwa einer Minute ist der Entwurf fertig.</p>
+      <img src="img/4_gliederung.jpg" alt="Vorgeschlagene Foliengliederung">
+    </div>
+
+    <div class="card">
+      <h3><span class="num">6</span>Ergebnis prüfen und bearbeiten</h3>
+      <p>Mit <b>Design bearbeiten</b> öffnet sich der Editor. Jede Fachaussage prüfen, Bilder ersetzen, Text kürzen und einen KI-Vermerk einfügen.</p>
+      <img src="img/5_ergebnis.jpg" alt="Generierte Präsentation">
+    </div>
+
+    <div class="card">
+      <h3><span class="num">7</span>Speichern, exportieren, einsetzen</h3>
+      <p>Canva speichert automatisch. Über <b>Download</b> den Dateityp wählen: <b>PDF</b> für den Druck oder <b>PowerPoint (PPTX)</b>. Alternativ direkt aus Canva präsentieren oder einen Ansichtslink teilen.</p>
+      <p class="note">Funktionen mit Kronen-Symbol gibt es nur in Pro bzw. Education.</p>
+      <img src="img/6_download.jpg" alt="Download-Menü in Canva" style="max-width:300px">
+    </div>
+
+    <div class="card full">
+      <h3><span class="num">8</span>Daten löschen</h3>
+      <p>Nicht mehr benötigte Designs und Uploads unter <b>Projekte</b> löschen und den <b>Papierkorb</b> leeren. Chatverläufe in Canva AI über das Menü <b>···</b> am Chat löschen. Wer Canva nicht mehr nutzt, löscht das Konto unter <b>Einstellungen</b>.</p>
+      <p class="note">Gelöschte Chats lassen sich nicht wiederherstellen. Gratisversion: ca. 20 KI-Nutzungen pro Monat, Ergebnisse immer fachlich prüfen. Screenshots: canva.com, 23.11.2026.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Team Steinkara · Esma Topkara · Abigail Steinhardt</span>
+  <span>Mit Hilfe von KI erstellt</span>
+</div></footer>
+
+</body>
+</html>
